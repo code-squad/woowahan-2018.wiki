@@ -24,7 +24,7 @@ body: {
 ```
 ### On Fail 
 ```
-status-code: 400
+status-code: 400 (BAD REQUEST)
 body: {
     status : FAIL , 
     message : {error message} 
