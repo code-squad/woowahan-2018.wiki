@@ -8,7 +8,8 @@ method : POST
 Parameters:
     username : String 
     email : String 
-    password : String   <- Must contain at least one character, one numeric, and two special characters. 
+    password : String   <- Must contain at least one character, 
+                           one numeric, and two special characters. 
                            Min size 10. 
 ``` 
 
